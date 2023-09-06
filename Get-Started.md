@@ -1,0 +1,39 @@
+Want a quick start to using Gust Symbols? Here it is. Learn how to use Gust Symbols in your web-based projects.
+
+## CSS
+
+Import the CSS file:
+
+```html
+<link rel="stylesheet" href="/path/to/gustsymbols.css">
+```
+
+## JS
+
+Import the JS file:
+
+```html
+<script src="/path/to/gustsymbols.js"></script>
+```
+
+## HTML
+
+Start adding symbols to your HTML:
+
+```html
+<i class="gs">gust-logo</i>
+```
+
+The class must always be `gs`. You can find the names of the symbols [here](https://curbaicode.github.io/Gust-Symbols/). This example uses a typographical feature call ligatures, which allows the rendering of a symbol glyph simply by using its textual name. The replacement is done automatically by the web browser.
+
+The symbols are `display: inline-block` and default to the current font size. You can control this by setting the `--gs-display` CSS variable.
+
+---
+
+Alternatively, you can use a `data-` HTML attribute to display symbols:
+
+```html
+<i class="gs" data-icon="gust-logo"></i>
+```
+
+Symbols displayed using a `data-` attribute are `display: block` and default to the current font size.
