@@ -2,7 +2,7 @@ Want a quick start to using Gust Symbols? Here it is. Learn how to use Gust Symb
 
 ## CSS
 
-Import the CSS file:
+Import the CSS file in the `<head>` tag:
 
 ```html
 <link rel="stylesheet" href="/path/to/gustsymbols.css">
@@ -10,7 +10,7 @@ Import the CSS file:
 
 ## JS
 
-Import the JS file:
+Import the JS file at the end of the `<body>` tag:
 
 ```html
 <script src="/path/to/gustsymbols.js"></script>
