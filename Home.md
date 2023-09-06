@@ -1,3 +1,3 @@
 Welcome to the Gust Symbols wiki!
 
-[Get Started](wiki/Get Started) for free!
+[Get Started](https://github.com/CurbaiCode/Gust-Symbols/wiki/Get-Started/) for free!
