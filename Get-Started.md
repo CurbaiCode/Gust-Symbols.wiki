@@ -2,7 +2,7 @@ Want a quick start to using Gust Symbols? Look no further. Learn how to use Gust
 
 ## 1. Download Gust Symbols
 
-Just head to our [latest release](https://github.com/CurbaiCode/Gust-Symbols/releases/latest/) and download the kit.
+Just head on over to our [latest release](https://github.com/CurbaiCode/Gust-Symbols/releases/latest/) and download the kit.
 
 ## 2. Set Up Your Code
 
