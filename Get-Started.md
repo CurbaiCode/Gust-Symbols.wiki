@@ -1,4 +1,4 @@
-Want a quick start to using Gust Symbols? Here it is. Learn how to use Gust Symbols in your web-based projects.
+Want a quick start to using Gust Symbols? Look no further. Learn how to use Gust Symbols in your web-based projects.
 
 ## 1. Download Gust Symbols
 
