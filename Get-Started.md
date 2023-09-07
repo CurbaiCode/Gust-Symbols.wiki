@@ -1,6 +1,12 @@
 Want a quick start to using Gust Symbols? Here it is. Learn how to use Gust Symbols in your web-based projects.
 
-## CSS
+## 1. Download Gust Symbols
+
+Just head to our [latest release](https://github.com/CurbaiCode/Gust-Symbols/releases/latest/) and download the kit.
+
+## 2. Set Up Your Code
+
+### CSS
 
 Import the CSS file in the `<head>` tag:
 
@@ -8,7 +14,7 @@ Import the CSS file in the `<head>` tag:
 <link rel="stylesheet" href="/path/to/gustsymbols.css">
 ```
 
-## JS
+### JS
 
 Import the JS file at the end of the `<body>` tag:
 
@@ -16,7 +22,7 @@ Import the JS file at the end of the `<body>` tag:
 <script src="/path/to/gustsymbols.js"></script>
 ```
 
-## HTML
+### HTML
 
 Start adding symbols to your HTML:
 
