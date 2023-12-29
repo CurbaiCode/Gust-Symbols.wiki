@@ -27,10 +27,16 @@ Import the JS file at the end of the `<body>` tag:
 Start adding symbols to your HTML:
 
 ```html
-<i class="gs">gust-logo</i>
+<i class="gs">circle</i>
 ```
 
-The class must always be `gs`. You can find the names of the symbols [here](https://curbaicode.github.io/Gust-Symbols/). This example uses a typographical feature call ligatures, which allows the rendering of a symbol glyph simply by using its textual name. The replacement is done automatically by the web browser.
+or
+
+```html
+<i class="gsl">gust</i>
+```
+
+The class must always begin with `gs`, with the exception of using `gsl` instead for logos. You can find the names of the symbols [here](https://curbaicode.github.io/Gust-Symbols/). This example uses a typographical feature call ligatures, which allows the rendering of a symbol glyph simply by using its textual name. The replacement is done automatically by the web browser.
 
 The symbols are `display: inline-block` and default to the current font size. You can control this by setting the `--gs-display` CSS variable.
 
@@ -39,7 +45,7 @@ The symbols are `display: inline-block` and default to the current font size. Yo
 Alternatively, you can use a `data-` HTML attribute to display symbols:
 
 ```html
-<i class="gs" data-icon="gust-logo"></i>
+<i class="gs" data-icon="circle"></i>
 ```
 
 Symbols displayed using a `data-` attribute are `display: block` and default to the current font size.
